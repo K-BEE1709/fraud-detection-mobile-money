@@ -1,0 +1,20 @@
+# Python
+_pycache_/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+
+
+*.csv
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
