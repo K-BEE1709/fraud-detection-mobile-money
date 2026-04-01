@@ -1,4 +1,5 @@
 # Python
+.venv/
 _pycache_/
 *.pyc
 *.pyo
